@@ -1,0 +1,157 @@
+/* 공통 너비 기준 */
+:root {
+  --todo-width: 500px;
+}
+
+/* 기본 텍스트 정렬 */
+h1 {
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+/* 전체 콘텐츠 중앙 정렬 */
+#content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* 입력 영역 */
+#input-box {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 20px;
+  width: var(--todo-width);
+}
+
+#input-bar {
+  flex: 1;
+  height: 35px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px 0 0 5px;
+  font-size: 16px;
+}
+
+#select-bar {
+  width: 100px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 14px;
+}
+
+#add {
+  width: 100px;
+  height: 35px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#add:hover {
+  background-color: #45a049;
+}
+
+/* 할 일 리스트 컨테이너 */
+#todo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px; /* 입력 영역과의 간격 */
+}
+
+.todo-list {
+  padding: 0;
+  margin: 0;
+}
+
+/* 필터 버튼 박스 */
+#filter-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+#filter-box button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #bbdefb; /* 연한 파란색 */
+  color: #333;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#filter-box button.active {
+  background-color: #2196F3; /* 진한 파란색 */
+  color: white;
+}
+
+/* 리스트 항목 */
+.items {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: var(--todo-width);
+  height: 50px;
+  padding: 0 15px;
+  margin: 8px 0;
+  border-radius: 8px;
+  background-color: lightgray;
+  gap: 20px;
+}
+
+/* 완료된 항목 스타일 */
+.items.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.items.completed .del {
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* 우선순위 스타일 */
+.priority-low {
+  background-color: #A3C6C4;
+  color: white;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.priority-medium {
+  background-color: yellow;
+  color: black;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.priority-high {
+  background-color: red;
+  color: white;
+  padding: 2px;
+  border-radius: 5px;
+}
+/* 삭제 버튼 */
+.del {
+  background-color: purple;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+  margin-left: 20px;
+}
